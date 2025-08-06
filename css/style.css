@@ -1,0 +1,77 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    padding-top: 56px; /* Evita que o conteúdo fique atrás da navbar fixa */
+    background-color: #f9f9f9;
+    color: #5a3921;
+}
+
+.cart-icon {
+    position: relative;
+}
+
+#cart-count {
+    position: absolute;
+    top: -10px;
+    right: -10px;
+    background-color: #8B0000; /* Um tom de vermelho escuro elegante */
+    color: white;
+    border-radius: 50%;
+    padding: 5px 10px;
+    font-weight: bold;
+    font-size: 12px;
+}
+
+.modal-body {
+    max-height: 400px;
+    overflow-y: auto;
+    background-color: #fff8f0; /* tom suave para destacar do fundo */
+}
+
+/* Botões gerais */
+button, .btn {
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+/* Botão principal */
+.btn-primary,
+.btn-outline-secondary:hover {
+    background-color: #8B4513;
+    border-color: #8B4513;
+    color: white;
+}
+
+/* Texto de totais */
+#subtotal,
+#total {
+    font-weight: bold;
+    color: #5a3921;
+}
+
+/* Input de cupom */
+#coupon {
+    border: 1px solid #8B4513;
+}
+
+/* Seletor de parcelas */
+#installment-options select {
+    border: 1px solid #ccc;
+}
+
+/* Estilo dos itens do carrinho */
+.cart-item {
+    background-color: #fff;
+    border: 1px solid #e0d4c4;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+/* Botão remover */
+.remove-btn {
+    background-color: #a52a2a;
+    color: white;
+    border: none;
+}
+.remove-btn:hover {
+    background-color: #800000;
+}
